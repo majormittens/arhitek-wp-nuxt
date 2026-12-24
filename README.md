@@ -1,17 +1,3 @@
-<p align="left">
-  <a href="https://travis-ci.org/krestaino/nuepress"><img src="https://travis-ci.org/krestaino/nuepress.svg?branch=master" alt="Build Status"></a>
-</p>
-
-## NuePress
-
-[Nuxt.js](https://github.com/nuxt/nuxt.js) + [WordPress REST API](https://developer.wordpress.org/rest-api/)
-
-![Screenshot](.github/screenshot.png)
-
-## Demo
-
-[https://nuepress.kmr.io](https://nuepress.kmr.io/)
-
 ## Development
 
 ```bash
